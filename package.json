@@ -9,8 +9,8 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "boodoo": "^1.4.3",
-    "haticons": "^1.0.0"
+    "boodoo": "^1.4.4",
+    "haticons": "^1.0.4"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.0.0",
